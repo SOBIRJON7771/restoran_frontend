@@ -87,10 +87,7 @@ export default function Home() {
   };
 
   // QIDIRUV FILTRI
-  const filteredData = data.filter(item => 
-    item.name.toLowerCase().includes(searchTerm.toLowerCase())
-  );
-
+const filteredData = Array.isArray(data) ? data.filter(item => item.name.toLowerCase().includes(searchTerm.toLowerCase())) : [];
   return (
     <main className="min-h-screen p-8 bg-[#fdfdfd] text-gray-900">
       
